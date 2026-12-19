@@ -1,3 +1,11 @@
+> 🚀 **Looking for a full SaaS Launch Page Builder with AI-generated 3D mockups?**
+>
+> Check out **[SaaS Launch Scrollytelling on Agensi]((https://www.agensi.io/skills/saas-launch-scrollytelling?ref=JOAOLEAL)
+** — a complete production skill for Claude Code, Cursor, OpenCode, and Codex CLI that builds Linear & Apple-grade React + Tailwind + Framer Motion launch pages (with 7 conversion sections, Bento Grid, sticky scrollytelling, and automated visuals via Nano Banana Pro).
+
+---
+
+
 # scroll-craft
 
 **An agent skill for building premium, scroll-driven websites, with a real design standard.**
